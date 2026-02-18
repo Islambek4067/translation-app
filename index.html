@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+  </head>
+  <style>
+    *{
+      font-family: sans-serif;
+    }
+  </style>
+  <body style="display: flex;align-items: center;justify-content: center;height: 100vh;">
+    <div style="display: flex; flex-direction: column ;gap: 5px;align-items: center; background-color: beige;width: fit-content;padding: 30px; border-radius: 10px;gap: 10px;">
+      <div style="display: flex; flex-direction: column; gap: 10px;width: 100%;">
+      <input class="current-word" style="padding: 5px" type="text" placeholder="Write word" />
+    <button
+    class="translate-btn"
+      style="
+        border: none;
+        font-weight: bold;
+        background: black;
+        color: white;
+        padding: 7px 15px;
+        border-radius: 5px;
+      "
+    >
+      Translate
+    </button>
+    </div>
+    <img width="40px" src="language.png" alt="">
+    <p class="translated-word" style="border: 1px black solid; padding: 5px ;border-radius: 5px;width: 200px;width: 100%;">Your word</p>
+    <ul class="box" style="list-style: none;">
+      
+      
+    </ul>
+    </div>
+    
+    <script src="script.js"></script>
+  </body>
+</html>
